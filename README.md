@@ -96,7 +96,6 @@ reuse it.
 | --- | --- |
 | Library `minSdk` | Android 5 (API 21), the same as Conscrypt, so no app has to raise its minimum |
 | PQC verified on | Android 9, 10, 12 and 13 (emulators) and Android 17 (Pixel 6) |
-| Not tested yet | Android 5 to 8, 11, and 14 to 16 |
 
 Requirements for the app: Kotlin 2.2 or later, and OkHttp 4.9 or later if the interceptor is used
 (tested with 4.12.0 and 5.5.1).
