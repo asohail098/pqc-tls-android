@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!--
+        A deliberately wrong pin, so the sample can show that certificate pins in the network security config are
+        still enforced after PqcTls.install(). Requests to this host must fail.
+    -->
+    <domain-config>
+        <domain includeSubdomains="false">www.wikipedia.org</domain>
+        <pin-set>
+            <pin digest="SHA-256">AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</pin>
+        </pin-set>
+    </domain-config>
+</network-security-config>

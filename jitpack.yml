@@ -1,0 +1,4 @@
+jdk:
+  - openjdk17
+install:
+  - ./gradlew :pqc-tls:publishToMavenLocal -x test

@@ -1,0 +1,60 @@
+SETUP|Android 12 (API 31), Google sdk_gphone64_arm64
+SETUP|PqcTls 0.1.0, Conscrypt 2.10.0, installed: true
+SETUP|First security provider: Conscrypt
+SETUP|Certificate checks by: AndroidNSSP
+RESULT|1|okhttp-pqc|www.cloudflare.com|COMPATIBLE|X25519MLKEM768|TLSv1.3|OKHTTP|X25519MLKEM768|HTTP 200|COMPATIBLE|PASS
+RESULT|1|okhttp-classical|github.com|NOT_COMPATIBLE|X25519|TLSv1.3|OKHTTP||HTTP 200|NOT_COMPATIBLE|PASS
+RESULT|1|urlconnection-pqc|one.one.one.one|COMPATIBLE|X25519MLKEM768|TLSv1.3|URL_CONNECTION|X25519MLKEM768|HTTP 200|COMPATIBLE|PASS
+RESULT|1|probe-pqc|www.google.com|COMPATIBLE|X25519MLKEM768|TLSv1.3|PROBE||Handshake completed|COMPATIBLE|PASS
+RESULT|1|probe-classical|httpbin.org|NOT_COMPATIBLE|X25519|TLSv1.3|PROBE||Handshake completed|NOT_COMPATIBLE|PASS
+RESULT|1|webview|example.com|UNKNOWN|||||Page loaded|UNKNOWN|PASS
+RESULT|1|not-contacted|api.example.org|UNKNOWN|||||No request made|UNKNOWN|PASS
+RESULT|1|expired-certificate|expired.badssl.com|UNKNOWN|||||Rejected: certificate expired|REJECTED|PASS
+RESULT|1|okhttp-wrong-pin|www.cloudflare.com|COMPATIBLE|X25519MLKEM768|TLSv1.3|OKHTTP||Rejected: certificate pin mismatch|REJECTED|PASS
+RESULT|1|config-wrong-pin-okhttp|www.wikipedia.org|UNKNOWN|||||Rejected: certificate pin mismatch|REJECTED|PASS
+RESULT|1|config-wrong-pin-urlconnection|www.wikipedia.org|UNKNOWN|||||Rejected: certificate pin mismatch|REJECTED|PASS
+RESULT|2|okhttp-pqc|www.cloudflare.com|COMPATIBLE|X25519MLKEM768|TLSv1.3|OKHTTP|X25519MLKEM768|HTTP 200|COMPATIBLE|PASS
+RESULT|2|okhttp-classical|github.com|NOT_COMPATIBLE|X25519|TLSv1.3|OKHTTP||HTTP 200|NOT_COMPATIBLE|PASS
+RESULT|2|urlconnection-pqc|one.one.one.one|COMPATIBLE|X25519MLKEM768|TLSv1.3|URL_CONNECTION|X25519MLKEM768|HTTP 200|COMPATIBLE|PASS
+RESULT|2|probe-pqc|www.google.com|COMPATIBLE|X25519MLKEM768|TLSv1.3|PROBE||Handshake completed|COMPATIBLE|PASS
+RESULT|2|probe-classical|httpbin.org|NOT_COMPATIBLE|X25519|TLSv1.3|PROBE||Handshake completed|NOT_COMPATIBLE|PASS
+RESULT|2|webview|example.com|UNKNOWN|||||Page loaded|UNKNOWN|PASS
+RESULT|2|not-contacted|api.example.org|UNKNOWN|||||No request made|UNKNOWN|PASS
+RESULT|2|expired-certificate|expired.badssl.com|UNKNOWN|||||Failed: SocketException Connection reset|REJECTED|INCONCLUSIVE
+RESULT|2|okhttp-wrong-pin|www.cloudflare.com|COMPATIBLE|X25519MLKEM768|TLSv1.3|OKHTTP||Rejected: certificate pin mismatch|REJECTED|PASS
+RESULT|2|config-wrong-pin-okhttp|www.wikipedia.org|UNKNOWN|||||Rejected: certificate pin mismatch|REJECTED|PASS
+RESULT|2|config-wrong-pin-urlconnection|www.wikipedia.org|UNKNOWN|||||Rejected: certificate pin mismatch|REJECTED|PASS
+RESULT|3|okhttp-pqc|www.cloudflare.com|COMPATIBLE|X25519MLKEM768|TLSv1.3|OKHTTP|X25519MLKEM768|HTTP 200|COMPATIBLE|PASS
+RESULT|3|okhttp-classical|github.com|NOT_COMPATIBLE|X25519|TLSv1.3|OKHTTP||HTTP 200|NOT_COMPATIBLE|PASS
+RESULT|3|urlconnection-pqc|one.one.one.one|COMPATIBLE|X25519MLKEM768|TLSv1.3|URL_CONNECTION|X25519MLKEM768|HTTP 200|COMPATIBLE|PASS
+RESULT|3|probe-pqc|www.google.com|COMPATIBLE|X25519MLKEM768|TLSv1.3|PROBE||Handshake completed|COMPATIBLE|PASS
+RESULT|3|probe-classical|httpbin.org|NOT_COMPATIBLE|X25519|TLSv1.3|PROBE||Handshake completed|NOT_COMPATIBLE|PASS
+RESULT|3|webview|example.com|UNKNOWN|||||Page loaded|UNKNOWN|PASS
+RESULT|3|not-contacted|api.example.org|UNKNOWN|||||No request made|UNKNOWN|PASS
+RESULT|3|expired-certificate|expired.badssl.com|UNKNOWN|||||Rejected: certificate expired|REJECTED|PASS
+RESULT|3|okhttp-wrong-pin|www.cloudflare.com|COMPATIBLE|X25519MLKEM768|TLSv1.3|OKHTTP||Rejected: certificate pin mismatch|REJECTED|PASS
+RESULT|3|config-wrong-pin-okhttp|www.wikipedia.org|UNKNOWN|||||Rejected: certificate pin mismatch|REJECTED|PASS
+RESULT|3|config-wrong-pin-urlconnection|www.wikipedia.org|UNKNOWN|||||Rejected: certificate pin mismatch|REJECTED|PASS
+RESULT|4|okhttp-pqc|www.cloudflare.com|COMPATIBLE|X25519MLKEM768|TLSv1.3|OKHTTP|X25519MLKEM768|HTTP 200|COMPATIBLE|PASS
+RESULT|4|okhttp-classical|github.com|NOT_COMPATIBLE|X25519|TLSv1.3|OKHTTP||HTTP 200|NOT_COMPATIBLE|PASS
+RESULT|4|urlconnection-pqc|one.one.one.one|COMPATIBLE|X25519MLKEM768|TLSv1.3|URL_CONNECTION|X25519MLKEM768|HTTP 200|COMPATIBLE|PASS
+RESULT|4|probe-pqc|www.google.com|COMPATIBLE|X25519MLKEM768|TLSv1.3|PROBE||Handshake completed|COMPATIBLE|PASS
+RESULT|4|probe-classical|httpbin.org|NOT_COMPATIBLE|X25519|TLSv1.3|PROBE||Handshake completed|NOT_COMPATIBLE|PASS
+RESULT|4|webview|example.com|UNKNOWN|||||Page loaded|UNKNOWN|PASS
+RESULT|4|not-contacted|api.example.org|UNKNOWN|||||No request made|UNKNOWN|PASS
+RESULT|4|expired-certificate|expired.badssl.com|UNKNOWN|||||Failed: SocketException Connection reset|REJECTED|INCONCLUSIVE
+RESULT|4|okhttp-wrong-pin|www.cloudflare.com|COMPATIBLE|X25519MLKEM768|TLSv1.3|OKHTTP||Rejected: certificate pin mismatch|REJECTED|PASS
+RESULT|4|config-wrong-pin-okhttp|www.wikipedia.org|UNKNOWN|||||Rejected: certificate pin mismatch|REJECTED|PASS
+RESULT|4|config-wrong-pin-urlconnection|www.wikipedia.org|UNKNOWN|||||Rejected: certificate pin mismatch|REJECTED|PASS
+RESULT|5|okhttp-pqc|www.cloudflare.com|COMPATIBLE|X25519MLKEM768|TLSv1.3|OKHTTP|X25519MLKEM768|HTTP 200|COMPATIBLE|PASS
+RESULT|5|okhttp-classical|github.com|NOT_COMPATIBLE|X25519|TLSv1.3|OKHTTP||HTTP 200|NOT_COMPATIBLE|PASS
+RESULT|5|urlconnection-pqc|one.one.one.one|COMPATIBLE|X25519MLKEM768|TLSv1.3|URL_CONNECTION|X25519MLKEM768|HTTP 200|COMPATIBLE|PASS
+RESULT|5|probe-pqc|www.google.com|COMPATIBLE|X25519MLKEM768|TLSv1.3|PROBE||Handshake completed|COMPATIBLE|PASS
+RESULT|5|probe-classical|httpbin.org|NOT_COMPATIBLE|X25519|TLSv1.3|PROBE||Handshake completed|NOT_COMPATIBLE|PASS
+RESULT|5|webview|example.com|UNKNOWN|||||Page loaded|UNKNOWN|PASS
+RESULT|5|not-contacted|api.example.org|UNKNOWN|||||No request made|UNKNOWN|PASS
+RESULT|5|expired-certificate|expired.badssl.com|UNKNOWN|||||Failed: SocketException Connection reset|REJECTED|INCONCLUSIVE
+RESULT|5|okhttp-wrong-pin|www.cloudflare.com|COMPATIBLE|X25519MLKEM768|TLSv1.3|OKHTTP||Rejected: certificate pin mismatch|REJECTED|PASS
+RESULT|5|config-wrong-pin-okhttp|www.wikipedia.org|UNKNOWN|||||Rejected: certificate pin mismatch|REJECTED|PASS
+RESULT|5|config-wrong-pin-urlconnection|www.wikipedia.org|UNKNOWN|||||Rejected: certificate pin mismatch|REJECTED|PASS
+DONE|rounds=5|passed=52|failed=0|inconclusive=3|total=55
