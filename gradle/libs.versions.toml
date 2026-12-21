@@ -1,6 +1,6 @@
 [versions]
-agp = "9.5.3"
-kotlin = "2.5.0"
+agp = "9.2.1"
+kotlin = "2.2.10"
 pqcTls = "0.1.0"
 conscrypt = "2.10.0"
 # The library compiles against the oldest versions it supports, so apps are never forced to upgrade.
