@@ -3,7 +3,7 @@
 Post-quantum TLS for Android apps, in three lines of code.
 
 The library bundles [Conscrypt](https://github.com/google/conscrypt) and makes it the app's TLS provider, so OkHttp,
-Retrofit and `HttpsURLConnection` offer the hybrid key exchange **X25519MLKEM768** on every supported Android
+Retrofit and `HttpsURLConnection` offer the hybrid key exchange on every supported Android
 version. It also tells the app, per host, which key exchange its connections actually used.
 
 ## Setup
